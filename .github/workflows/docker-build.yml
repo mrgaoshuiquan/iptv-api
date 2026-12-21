@@ -14,9 +14,11 @@ permissions:
 
 jobs:
   test:
+    name: Code Quality Checks
     uses: ./.github/workflows/tests.yml
 
   build:
+    name: Docker Build & Push
     needs: test
     runs-on: ubuntu-latest
 
