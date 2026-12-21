@@ -5,7 +5,7 @@
 # Filling in the channel name will directly retain the record to the final result of the channel, such as: CCTV-1, interface address;
 # If the channel name is not filled in, the address will be added to the results of all channels, with multiple records entered on new lines.
 
-# 频道名称,接口地址
+# 频道名称,接口地址。
 免费分享,https://测试.nxog.top/m/tv/xjj.php?id=0
 禁止收费,https://测试.nxog.top/m/tv/xjj.php?id=0
 主页地址,https://测试.nxog.top/m/tv/xjj.php?id=0
