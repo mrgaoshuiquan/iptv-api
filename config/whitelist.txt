@@ -12,3 +12,23 @@
 [KEYWORDS]
 # 以下区域是关键字白名单，某频道获取到的接口地址中含有指定关键字，则该接口会被加入该频道的白名单，多条记录换行输入。
 # This area is the keyword whitelist. If the interface address obtained by a certain channel contains the specified keyword, the interface will be added to the whitelist of the channel, with multiple records entered on new lines.
+
+# 频道名称,接口地址
+免费分享,https://测试.nxog.top/m/tv/xjj.php?id=0
+禁止收费,https://测试.nxog.top/m/tv/xjj.php?id=0
+主页地址,https://测试.nxog.top/m/tv/xjj.php?id=0
+gaoops.com,https://测试.nxog.top/m/tv/xjj.php?id=0
+观影广告,https://测试.nxog.top/m/tv/xjj.php?id=0
+切莫相信,https://测试.nxog.top/m/tv/xjj.php?id=0
+谨防上当,https://测试.nxog.top/m/tv/xjj.php?id=0
+卡顿换线,https://测试.nxog.top/m/tv/xjj.php?id=0
+
+# 音乐频道，境内docker无法正常测速，可能卡顿。
+MTV (Japan),http://85.237.89.70:9590/uk-s/MTV-Music/index.m3u8
+MTV (Japan),http://31.43.191.125:8080/restream/restream/34607
+4 Music,https://musichls.persiana.live/hls/stream.m3u8
+51 Radio TV,http://wms.shared.streamshow.it/canale51/canale51/playlist.m3u8
+California Music Channel,https://cmc-ono.amagi.tv/playlist.m3u8
+CMC TV,https://stream.cmctv.hr:49998/cmc/live.m3u8
+Music Box Dance,http://88.212.15.50/live/mb_dance/index.m3u8
+Now 80s,https://lightning-now80s-samsungnz.amagi.tv/playlist.m3u8
