@@ -430,7 +430,7 @@ def get_epg_url():
         ref = os.getenv("GITHUB_REF", "gd")
         return join_url(config.cdn_url, f"https://raw.githubusercontent.com/{repository}/{ref}/output/epg/epg.gz")
     else:
-        return f"{get_public_url()}/epg/epg.gz"
+        return "https://iptv.gaoops.top/epg/epg.gz"  # 自定义公网EPG地址
 
 
 def get_logo_url():
