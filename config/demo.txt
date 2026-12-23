@@ -11,7 +11,7 @@ gaoops.com
 📺央视频道,#genre#
 CCTV-1
 CCTV-2
-CCTV3
+CCTV-3
 CCTV-4
 CCTV-5
 CCTV-5+
